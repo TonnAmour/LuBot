@@ -1,0 +1,20 @@
+{
+   "owner": "521xxxxxxxxxx",
+   "owner_name": "TonnAmour",
+   "limit": 25,
+   "ram_limit": "512mb",
+   "max_upload": 100,
+   "cooldown": 2,
+   "timer": 180000,
+   "timeout": 1800000,
+   "hold_threshold": 3,
+   "permanent_threshold": 5,
+   "notify_threshold": 8,
+   "banned_threshold": 10,
+   "blocks": [],
+   "evaluate_chars": ["=>", "~>", "<", ">", "$"],
+   "pairing": {
+      "state": true,
+      "number": 521xxxxxxxxxx
+   }
+}

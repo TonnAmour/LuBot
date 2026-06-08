@@ -1,0 +1,15 @@
+{
+   "name": "lubot",
+   "version": "1.0.0",
+   "description": "Base ultra optimizada para WhatsApp Bot — miles de sub-bots, respuesta inmediata",
+   "main": "index.js",
+   "type": "module",
+   "scripts": {
+      "start": "node index.js",
+      "dev": "node --watch index.js"
+   },
+   "dependencies": {
+      "@neoxr/wb": "^6.0.0-rc.59",
+      "date-fns": "^4.1.0"
+   }
+}
