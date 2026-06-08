@@ -24,12 +24,7 @@ export const run = {
 
       print += global.footer
 
-      client.sendMessageModify(m.chat, print, m, {
-         largeThumb: true,
-         type: 'preview-link',
-         ratio: 'landscape',
-         thumbnail: Utils.isUrl(setting.cover) ? setting.cover : Buffer.from(setting.cover, 'base64')
-      })
+      client.sendMessage(m.chat, { text: print })
    },
    error: false
 }
